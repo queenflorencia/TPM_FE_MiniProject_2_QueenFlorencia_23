@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body onload="loadProducts()">
+    <div class="sidebar">
+      <h2 class="logo-gradient">Fumart</h2>
+
+      <ul>
+        <li>🏠 Dashboard</li>
+        <li class="active">📦 Products</li>
+        <li>🛒 Orders</li>
+        <li>⚙️ Settings</li>
+      </ul>
+      <div class="sidebar-bottom">
+        <p>❔ Help</p>
+        <p>💬 Feedback</p>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="top-bar">
+        <h2>Products</h2>
+        <button
+          type="button"
+          class="add-btn"
+          onclick="window.location.href='addproducts.html'"
+        >
+          + Add Product
+        </button>
+      </div>
+      <div id="product-container" class="product-list"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
